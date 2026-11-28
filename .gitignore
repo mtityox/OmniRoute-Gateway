@@ -1,0 +1,46 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+*secrets*
+*credentials*
+*.pem
+*.key
+
+# Model Weights & Adapters (Never Commit)
+*.gguf
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.onnx
+sheng_qwen_merged/
+models/
+weights/
+checkpoints/
+
+# Datasets, Databases & Outputs
+*.jsonl
+*.parquet
+*.csv
+*.db
+*.sqlite*
+datasets/
+data/
+outputs/
+
+# Runtimes, Caches & Local Tooling
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.py[cod]
+.pytest_cache/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.agents/
+

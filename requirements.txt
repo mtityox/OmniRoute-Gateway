@@ -1,0 +1,8 @@
+# OmniRoute Gateway v2.0 & Verification Suite
+# Core server (omniroute.py) and client (test_gateway.py) run purely on the Python 3.10+
+# standard library (http.server, urllib.request, json, re, argparse) for a <30MB RAM footprint.
+# Optional packages below are provided for extended dotenv configuration and HTTP client testing:
+
+python-dotenv>=1.0.0
+requests>=2.31.0
+
