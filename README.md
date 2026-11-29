@@ -1,8 +1,9 @@
 # OmniRoute Gateway v2.0: Dialect-Aware Edge AI Reverse Proxy
 
-[![Portfolio Showcase](https://img.shields.io/badge/Diani_DataLink-Engineering_Portfolio-f59e0b?style=for-the-badge)](https://www.dianidatalink.co.ke/portfolio)
+[![Product Showcase](https://img.shields.io/badge/Diani_DataLink-Product_Showcase-f59e0b?style=for-the-badge)](https://www.dianidatalink.co.ke/products/diani-cortex)
+[![Published Whitepaper](https://img.shields.io/badge/LinkedIn_Whitepaper-Read_Article-0A66C2?style=for-the-badge)](https://www.linkedin.com/pulse/building-local-first-human-in-the-loop-ai-operations-system-mtityo-4jkwf/)
 [![Control Plane Hub](https://img.shields.io/badge/Control_Plane-diani--cortex--engine-9333ea?style=for-the-badge)](https://github.com/mtityox/diani-cortex-engine)
-[![Companion Repo](https://img.shields.io/badge/Companion_Pipeline-Edge--AI--LoRA--Pipeline-0A66C2?style=for-the-badge)](https://github.com/mtityox/Edge-AI-LoRA-Pipeline)
+[![Companion Repo](https://img.shields.io/badge/Companion_Pipeline-Edge--AI--LoRA--Pipeline-0284c7?style=for-the-badge)](https://github.com/mtityox/Edge-AI-LoRA-Pipeline)
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg?style=for-the-badge)](./LICENSE)
 
 **OmniRoute Reverse Proxy Gateway v2.0** is a zero-dependency, low-latency semantic and dialect-routing HTTP gateway (`http://127.0.0.1:20128/v1/chat/completions`) engineered for constrained edge hardware (**Dual-Core Intel Ivy Bridge CPU, `<8 GB` DDR3 RAM, `<1.8 GB` active runtime ceiling, zero cloud dependencies**).
@@ -152,9 +153,13 @@ python test_gateway.py --interactive
 | **Control Plane & HITL Ops** | [diani-cortex-engine](https://github.com/mtityox/diani-cortex-engine) | Local-first AI operations runtime, daemon/task scheduling, and Human-in-the-Loop approval governance. |
 | **Inference & Dialect Routing** | **OmniRoute-Gateway** *(This Repo)* | OpenAI-compatible reverse proxy (`127.0.0.1:20128`) routing corporate English (`hermes`) vs. Kenyan Sheng (`sheng_qwen`). |
 | **Model Adaptation & Quantization** | [Edge-AI-LoRA-Pipeline](https://github.com/mtityox/Edge-AI-LoRA-Pipeline) | Low-RAM LoRA fine-tuning, FP16 merge, and `llama.cpp` `Q8_0` GGUF quantization (`476.17 MiB` footprint). |
-| **Academic Multi-Agent Research OS** | [DianiDataScholarOS](https://github.com/mtityox/DianiDataScholarOS) | Local-first multi-agent academic research framework with SQLite FSM and persistent ChromaDB RAG. |
 
-- **Portfolio & Technical Case Studies:** [https://www.dianidatalink.co.ke/portfolio](https://www.dianidatalink.co.ke/portfolio)
+---
+
+## Technical Whitepaper & Showcase
+
+- **Article:** [https://www.linkedin.com/pulse/building-local-first-human-in-the-loop-ai-operations-system-mtityo-4jkwf/](https://www.linkedin.com/pulse/building-local-first-human-in-the-loop-ai-operations-system-mtityo-4jkwf/)
+- **Portfolio:** [https://www.dianidatalink.co.ke/products/diani-cortex](https://www.dianidatalink.co.ke/products/diani-cortex)
 
 ---
 
@@ -162,7 +167,8 @@ python test_gateway.py --interactive
 
 **Hamisi Abdalla Mtityo**  
 *Chief Solution Architect & Lead AI Engineer — [Diani DataLink](https://www.dianidatalink.co.ke)*  
-- **Engineering Portfolio:** [https://www.dianidatalink.co.ke/portfolio](https://www.dianidatalink.co.ke/portfolio)
+- **Product Showcase:** [https://www.dianidatalink.co.ke/products/diani-cortex](https://www.dianidatalink.co.ke/products/diani-cortex)
+- **LinkedIn Whitepaper:** [Building a Local-First Human-in-the-Loop AI Operations System](https://www.linkedin.com/pulse/building-local-first-human-in-the-loop-ai-operations-system-mtityo-4jkwf/)
 - **Control Plane Hub Repo:** [https://github.com/mtityox/diani-cortex-engine](https://github.com/mtityox/diani-cortex-engine)
 - **Companion LoRA & GGUF Repo:** [https://github.com/mtityox/Edge-AI-LoRA-Pipeline](https://github.com/mtityox/Edge-AI-LoRA-Pipeline)
 
